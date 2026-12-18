@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "터널프리",
+    "slug": "tunnelfree-korea",
+    "scheme": "tunnelfree",
+    "version": "3.5.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "kr.tunnelfree.mobilemap",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "현재 위치에서 국내 경로를 찾고 이동 중 위치를 표시합니다.",
+        "NSMicrophoneUsageDescription": "버튼을 눌렀을 때 한국어 음성 명령을 듣습니다.",
+        "NSSpeechRecognitionUsageDescription": "말한 목적지와 길찾기 명령을 인식합니다.",
+        "NSMotionUsageDescription": "걸음수를 조회하고 하루 도보 활동 목표와 비교합니다."
+      }
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "내 위치에서 터널을 피하는 경로를 찾습니다."
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "목적지와 길찾기 명령을 말로 입력합니다."
+        }
+      ],
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "목적지와 길찾기 명령을 말로 입력합니다.",
+          "speechRecognitionPermission": "한국어 목적지 및 길찾기 명령을 인식합니다."
+        }
+      ],
+      [
+        "expo-sensors",
+        {
+          "motionPermission": "걸음수를 조회하고 하루 도보 활동 목표와 비교합니다."
+        }
+      ],
+      "expo-sharing"
+    ]
+  }
+}
